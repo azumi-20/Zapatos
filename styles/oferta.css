@@ -1,0 +1,32 @@
+.contenido-oferta{
+    transform: translateY(-12em);
+    background: #e7e7e7;
+}
+
+.cards-oferta{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 9%;
+}
+
+.imagen_card img{
+    width: 500px;
+}
+
+.contenido-oferta{
+   padding: 20px;
+}
+
+.cards-oferta p{
+    transform: translateY(10em);
+    font-size: 18px;
+}
+
+.cards-oferta h2{
+    transform: translateY(5.6em);
+    font-size: 2rem;
+}
+
+
+

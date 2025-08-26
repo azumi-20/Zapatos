@@ -1,0 +1,52 @@
+.fondo{
+    background-color: #ffffff;
+}
+
+.producto-collection{
+    transform: translateY(-10em);
+    padding: 20px 9%;
+}
+
+.producto-collection h2{
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.producto-collection .producto-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.producto-list .imagBox{
+     display: flex;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.producto-list .imagBox img{
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.producto-list .imagBox img:hover{
+    transform: scale(1.1);
+}
+
+.producto-list .title{
+   font-size: 17px;
+    font-weight: 400;
+    padding-top: 10px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.producto-list .price{
+    display: block;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
